@@ -14,6 +14,10 @@ StreamerInfo for class: ROOT::Experimental::RNTuple, version=1, checksum=0x655b8
   unsigned int   fNBytesFooter   offset=  0 type=13                     
   unsigned int   fLenFooter      offset=  0 type=13                     
   unsigned long  fReserved       offset=  0 type=14                     
-root [7]
+root [7] _file0->ls()
+TFile**         tutorials/v7/ntuple/ntpl002_vector.root
+ TFile*         tutorials/v7/ntuple/ntpl002_vector.root
+  KEY: ROOT::Experimental::RNTuple      F;1
+root [8] 
 ```
 ### RNTupleBare
