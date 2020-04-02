@@ -1,6 +1,6 @@
 ### RNTupleProper
 
-`
+```
 root [6] _file0->ShowStreamerInfo()
 OBJ: TList      TList   Doubly linked list : 0
 
@@ -15,5 +15,5 @@ StreamerInfo for class: ROOT::Experimental::RNTuple, version=1, checksum=0x655b8
   unsigned int   fLenFooter      offset=  0 type=13                     
   unsigned long  fReserved       offset=  0 type=14                     
 root [7]
-`
+```
 ### RNTupleBare
